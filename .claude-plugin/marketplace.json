@@ -1,0 +1,7 @@
+{
+  "name": "pixel-cats-home",
+  "owner": { "name": "Lutomsky" },
+  "plugins": [
+    { "name": "pixel-cats", "source": "./", "description": "A pixel-art cats room behind the Claude Code chat" }
+  ]
+}
