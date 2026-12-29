@@ -1,5 +1,9 @@
 {
   "name": "pixel-cats",
   "version": "0.2.0",
-  "description": "A pixel-art room behind the chat, with five calm cats that now and then jump between shelves, by day and by night"
+  "description": "A pixel-art room behind the chat, with five calm cats that now and then jump between shelves, by day and by night",
+  "author": {
+    "name": "Lutomsky"
+  },
+  "license": "MIT"
 }
